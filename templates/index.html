@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stellar Stories: Space Weather</title>
+    
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1>Stellar Stories: Space Weather Through the Eyes of Earthlings</h1>
+    </header>
+
+    <main class="story-container">
+        
+        <section id="sun-power-story" class="story-section">
+            <div class="video-column">
+                <h2 class="story-title">Sun Power: The Roar of Solar Storms</h2>
+                <video id="video-sun-power" controls>
+                    <source src="{{ url_for('static', filename='sun_power.mp4') }}" type="video/mp4">
+                </video>
+            </div>
+            <div class="content-column">
+                <div class="content-box">
+                    <h3>The Sun's Energetic Bursts</h3>
+                    <p>Did you know the Sun isn't just bright, but it can also roar? These powerful energy bursts are called **solar storms** or **solar flares**. They send high-speed particles racing towards Earth.</p>
+                    <p>Imagine fireworks but way bigger! Fortunately, Earth has a protective blanket called the **magnetic field** that acts as a shield, keeping our planet safe from the worst of the sun's energy bursts.</p>
+                    <p class="fun-fact"><strong>Fun Fact:</strong> Solar flares are measured in levels of intensity, and some can be absolutely *huge*!</p>
+                </div>
+            </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <section id="satellite-guardian-story" class="story-section reverse-layout">
+            <div class="video-column">
+                <h2 class="story-title">Satellite Guardian: Protecting Our Cosmic Friends</h2>
+                
+                <video id="video-satellite-guardian" controls>
+                    <source src="{{ url_for('static', filename='satellite_guardian.mp4') }}" type="video/mp4">
+                </video>
+            </div>
+            <div class="content-column">
+                <div class="content-box">
+                    <h3>Our Cosmic Weather Reporters</h3>
+                    <p>Meet our **heroic satellites**! They are constantly zipping around Earth, helping us track the weather, giving us GPS directions, and acting as our eyes in space. But solar storms can disrupt them, even sending them into a "spinning tizzy."</p>
+                    <p>NASA and other agencies use **smart tech and shields** to monitor space weather and protect these vital pieces of equipment. Satellites use backup systems to stay steady and keep working, even when the sun throws a cosmic tantrum.</p>
+                    <p class="fun-fact"><strong>Did You Know?</strong> A big solar storm in 2012 almost knocked out satellites on Earth—that’s why understanding space weather is so crucial!</p>
+                </div>
+            </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <section id="aurora-magic-story" class="story-section">
+            <div class="video-column">
+                <h2 class="story-title">Aurora Magic: The Sky's Dazzling Light Show</h2>
+                <video id="video-aurora-magic" controls>
+                    <source src="{{ url_for('static', filename='aurora_magic.mp4') }}" type="video/mp4">
+                </video>
+            </div>
+            <div class="content-column">
+                <div class="content-box">
+                    <h3>The Colorful Lights in the Sky</h3>
+                    <p>Sometimes, solar storms bring a spectacular surprise: the **Auroras** (Northern and Southern Lights)! These dancing lights are created when the Sun's particles hit and interact with our atmosphere, especially near the **Earth's poles**.</p>
+                    <p>Aurora activity is measured by the **KP index**. A higher KP index means a more intense and visible light show! The colors can be green, pink, or even red. No two auroras are exactly the same!</p>
+                    <p class="fun-fact"><strong>Best Viewing:</strong> The best time to see the auroras is during the winter months when the nights are the longest, making the sky primed for dazzling displays.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Stellar Stories: Space Weather Exploration</p>
+    </footer>
+
+</body>
+</html>
